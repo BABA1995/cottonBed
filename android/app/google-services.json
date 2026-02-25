@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270949915848",
+    "project_id": "cotton-bed-marketplace",
+    "storage_bucket": "cotton-bed-marketplace.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270949915848:android:8389030b3063db72df59fd",
+        "android_client_info": {
+          "package_name": "cotton.bed.marketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJGZbbJ4KEioNFreo6wPr61V-tJ28lHBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
